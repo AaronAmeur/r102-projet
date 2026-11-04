@@ -15,6 +15,30 @@ P {
     background-color: #292929;
     text-align: center;
 }
+.blanc {
+    color: #F5F1EA;
+}
+
+header {
+
+    display : flex ; 
+    justify-content:space-between;
+    align-items: center ; 
+    background-color: #292929;
+    color : #F5F1EA;
+    padding: 0 20px;
+}
+
+header a {
+    color: #F5F1EA ; 
+
+}
+
+header a:hover {
+    color: #f2a044;
+    text-decoration: underline;
+}
+
 
 #banniere {
     color: red;
@@ -25,7 +49,7 @@ P {
 } 
 
 a {
-    color: rgb(192, 255, 3);
+    color: #e49000 ; 
     text-decoration: none;
 }
 
