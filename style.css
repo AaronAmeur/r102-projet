@@ -1,21 +1,24 @@
 body {
-    background-color: brown;
+    background-color: #1e1e1e;
 } 
 
 h1 , h2 , h3 , h4 , h5 , h6 {
-    color: blue;
+    color: #f2a044;
     background-color: rgb(255, 3, 205);
+}
 
-} 
+P { 
+    color : #F5F1EA
+}
 
 .Beau {
     color: rgb(3, 255, 70);
     background-color: rgb(0, 0, 0);
 }
 
-#test {
+#banniere {
     color: red;
-    background-color: rgb(255, 3, 205);
+    background-color: #292929;
     border-style: solid;
     border-width: 5px;
 
@@ -23,7 +26,6 @@ h1 , h2 , h3 , h4 , h5 , h6 {
 
 a {
     color: rgb(192, 255, 3);
-    background-color: rgb(255, 3, 205);
     text-decoration: none;
 }
 
