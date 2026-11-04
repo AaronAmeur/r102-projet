@@ -1,9 +1,10 @@
 body {
     background-color: #1e1e1e;
-    margin : 0 
+    margin : 0 ;  
+    font-family: 'Inter', Arial, sans-serif;
 } 
 
-h1 , h2 , h3 , h4 , h5 , h6 {
+h1 , h2 , h3 , h4 , h5 , h6 , .titre , .sous-titre {
     color: #f2a044;
 }
 
@@ -15,10 +16,24 @@ P {
     background-color: #292929;
     text-align: center;
 }
+
+.logo h2 {
+    font-weight: bold
+}
 .blanc {
     color: #F5F1EA;
 }
 
+.titre {
+    font-size: clamp(48px, 6vw, 74px);
+    text-align: center;
+
+}
+.sous-titre {
+    font-size: clamp(18px, 6vw, 24px);
+    text-align: center;
+
+}
 header {
 
     display : flex ; 
@@ -39,6 +54,20 @@ header a:hover {
     text-decoration: underline;
 }
 
+nav { 
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+}
+
+.comp2 {
+    display : flex ; 
+    justify-content:space-around;
+    align-items: center ; 
+    background-color: #292929;
+    color : #F5F1EA;
+    padding: 0 20px;
+}
 
 #banniere {
     color: red;
