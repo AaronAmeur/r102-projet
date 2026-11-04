@@ -60,6 +60,14 @@ nav {
     font-size: 16px;
 }
 
+img {
+    width: 100%;
+    max-width: 549px;
+    max-height: 463px;
+    height: auto;
+    object-fit: contain;
+}
+
 .comp2 {
     display : flex ; 
     justify-content:space-around;
