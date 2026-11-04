@@ -1,5 +1,6 @@
 body {
     background-color: #1e1e1e;
+    margin : 0 
 } 
 
 h1 , h2 , h3 , h4 , h5 , h6 {
@@ -12,6 +13,7 @@ P {
 
 .bandeau1 {
     background-color: #292929;
+    text-align: center;
 }
 
 #banniere {
