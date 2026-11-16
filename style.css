@@ -11,8 +11,8 @@ h1 , h2 , h3 , h4 , h5 , h6 , .titre , .sous-titre {
     color: #F7971D;
 }
 
-P { 
-    color : #F5F1EA
+p { 
+    color : #F5F1EA;
 }
 
 .titre {
@@ -186,11 +186,17 @@ img {
     background-color: #F5F1EA;
     display: inline-block;
     vertical-align: top;
-    margin: 5%;
+    margin: 0.1%;
     border-style: ridge;
     border-width: 5px;
-    gap: 10px;
+    gap: 5px;
 }
+
+.avis p {
+    color: #000000;
+    line-height: 10px;
+    font-size: 0.8rem;
+} 
 
 .galerie-images img {
   width: 100%;
