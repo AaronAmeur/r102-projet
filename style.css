@@ -178,6 +178,7 @@ img {
   grid-template-columns: repeat(3, 1fr);
   gap: 8px;
   width: 100%;
+  max-width: 400px; 
 }
 
 .avis {
@@ -190,7 +191,7 @@ img {
 
 .galerie-images img {
   width: 100%;
-  height: auto;
+  aspect-ratio: 1 / 1;
   display: block;
   object-fit: cover;
   border-radius: 6px;
