@@ -49,16 +49,31 @@ nav {
     font-size: 16px;
 }
 
-header a {
-    color: #F5F1EA ; 
+img {
+    width: 100%;
+    max-width: 549px;
+    max-height: 463px;
+    height: auto;
+    object-fit: contain;
 }
 
-header a:hover {
-    color: #f2a044;
-    text-decoration: underline;
+.comp2 {
+    display : flex ; 
+    justify-content:space-around;
+    align-items: center ; 
+    background-color: #292929;
+    color : #F5F1EA;
+    padding: 0 20px;
 }
 
-/* LIENS ET BOUTONS */
+#banniere {
+    color: red;
+    background-color: #292929;
+    border-style: solid;
+    border-width: 5px;
+
+} 
+
 a {
     color: #e49000 ; 
     text-decoration: none;
