@@ -74,16 +74,6 @@ img {
 
 } 
 
-<<<<<<< HEAD
-.avis {
-    color: rgb(0, 0, 0);
-    background-color: #F5F1EA;
-    border-style: ridge;
-    border-width: 5px;
-}
-
-=======
->>>>>>> 7f0a8fa32d0f7af7611b0c5fbf3362fe98cec72a
 a {
     color: #e49000 ; 
     text-decoration: none;
@@ -178,6 +168,13 @@ img {
     justify-content: center;
 }
 
+.avis {
+    color: rgb(0, 0, 0);
+    background-color: #F5F1EA;
+    border-style: ridge;
+    border-width: 5px;
+    gap: 10px;
+}
 
 .acueil {
     text-align: center;
