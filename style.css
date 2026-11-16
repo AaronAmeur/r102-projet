@@ -101,3 +101,13 @@ a:active {
     background-color: rgb(221, 255, 0);
     text-decoration: underline;
 }
+
+.bouton {
+    display: inline-block;
+    background-color: #F7A71D;
+    color: #1e1e1e;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
