@@ -183,9 +183,6 @@ img {
 .avis {
     color: rgb(0, 0, 0);
     background-color: #F5F1EA;
-    display: inline-block;
-    vertical-align: top;
-    margin: 5%;
     border-style: ridge;
     border-width: 5px;
     gap: 10px;
@@ -195,8 +192,7 @@ img {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border-radius: 6px;
-  padding: 60px;
+  border-radius: 20px;
 }
 
 .concept {
