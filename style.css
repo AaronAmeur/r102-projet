@@ -91,14 +91,14 @@ a {
 }
 
 a:hover {
-    color: rgb(74, 3, 255);
-    background-color: rgb(42, 15, 123);
+    color: rgb(218, 218, 218);
+    background-color: rgba(223, 119, 0, 0);
     text-decoration: underline;
 }
 
 a:active {
-    color: rgb(255, 3, 7);
-    background-color: rgb(221, 255, 0);
+    color: #ffffff00;
+    background-color: #00000000;
     text-decoration: underline;
 }
 
@@ -112,9 +112,31 @@ a:active {
     font-weight: bold;
 }
 
-.galerie-images {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;        
-  justify-content: center;
+.bouton:hover {
+    color: #1e1e1e;
+    background-color: #F7A71D;
+    text-decoration: none;
 }
+
+.bouton:active {
+    color: #F7A71D;
+    background-color: #000000;
+    text-decoration: none;
+}
+
+.galerie-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: 100%;
+}
+
+
+.galerie-images img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
