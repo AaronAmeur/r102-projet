@@ -85,6 +85,13 @@ img {
 
 } 
 
+#avis {
+    color: rgb(0, 0, 0);
+    background-color: #F5F1EA;
+    border-style: ridge;
+    border-width: 5px;
+}
+
 a {
     color: #e49000 ; 
     text-decoration: none;
