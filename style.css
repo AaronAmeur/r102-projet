@@ -235,3 +235,10 @@ a:active {
     max-width: 549px;
     height: auto;
 }
+
+.horaire {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+
+}
