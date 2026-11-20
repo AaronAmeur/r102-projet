@@ -184,11 +184,30 @@ img {
     color: rgb(0, 0, 0);
     background-color: #F5F1EA;
     display: inline-block;
+    flex-direction: column;
     vertical-align: top;
     margin: 5%;
     border-style: ridge;
     border-width: 5px;
     gap: 5px;
+    max-width : 30vw;
+    max-height: 25vh; 
+    min-width : 30vw;
+    min-height: 25vh; 
+}
+.avis-zone {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 30px 50px;
+}
+.avis img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    max-width: none;
+    max-height: none;
 }
 
 .avis p {
