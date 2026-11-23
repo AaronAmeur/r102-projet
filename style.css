@@ -5,7 +5,6 @@ body {
     font-family: 'Inter', Arial, sans-serif;
 }
 
-
 /* TITRES ET TEXTES */
 h1, h2, h3, h4, h5, h6, .titre, .sous-titre {
     color: #F7971D;
@@ -166,7 +165,6 @@ a:active {
     margin: 5px 0 20px;
 }
 
-
 /* GALERIE */
 .galerie-images {
     display: grid;
@@ -174,7 +172,6 @@ a:active {
     gap: 20px;
     width: 100%;
 }
-
 
 /* AVIS */
 .avis {
@@ -217,7 +214,6 @@ a:active {
     line-height: 1.4;
     font-size: 0.9rem;
 }
-
 
 /* GALERIE - IMAGES */
 .galerie-images > div {
@@ -262,6 +258,7 @@ a:active {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px;
+    line-height: 0.5rem;
     padding: 30px 50px;
     align-items: stretch;
 
