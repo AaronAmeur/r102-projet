@@ -289,25 +289,29 @@ a:active {
 
 .menu {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
     width: 100%;
     align-items: start;
+    padding: 0 20px;
+    box-sizing: border-box;
 }
 
 .menu > div {
     text-align: center;
 }
 
-.menu img {
+.menu img,
+.menu-card img {
     display: block;
     width: 100%;
-    height: 280px;
+    height: auto;
+    aspect-ratio: 1.2 / 1;
     max-width: none;
     max-height: none;
     object-fit: cover;
     border-radius: 8px;
-    margin-bottom: 16px;
+    margin-bottom: 8px;
 }
 
 .menu h3 {
@@ -317,6 +321,35 @@ a:active {
 .menu p {
     margin: 0;
     line-height: 1.5;
+}
+
+.menus-heading {
+    margin: 32px 20px 12px;
+    font-size: 20px;
+}
+
+.menus-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.menu-card {
+    text-align: left;
+}
+
+.menu-card h3 {
+    margin: 0 0 4px;
+    font-size: 15px;
+}
+
+.menu-card p {
+    margin: 0;
+    color: #F5F1EA;
+    font-size: 12px;
+    line-height: 1.4;
+    text-transform: uppercase;
 }
 
 .login-card {
