@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+        <title>Connexion</title>
+        <link rel="icon" type="image/x-icon" href="./zac-emote-lol.ico">
+    </head>
+<body>
+	<header>
+		<a class="brand" href="index.html"><h2><span class="blanc">KEBAB </span>- MARKET</h2></a>
+		<nav aria-label="Navigation principale">
+			<a href="index.html#accueil">Accueil</a>
+			<a href="index.html#contact">Contact</a>
+		</nav>
+	</header>
+	<main>
+		<section class="login-card" aria-labelledby="login-title">
+			<h1 id="login-title">Connexion</h1>
+			<p class="intro">Connectez-vous à votre compte.</p>
+			<form action="#" method="post">
+				<label for="email">Adresse e-mail</label>
+				<input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required>
+				<label for="password">Mot de passe</label>
+				<input id="password" name="password" type="password" autocomplete="current-password" placeholder="Votre mot de passe" required>
+				<div class="options">
+					<label class="remember"><input type="checkbox" name="remember"> Se souvenir de moi</label>
+					<a href="#">Mot de passe oublié ?</a>
+				</div>
+				<button type="submit">Se connecter</button>
+			</form>
+			<p class="signup">Pas encore de compte ? <a href="#">Créer un compte</a></p>
+		</section>
+	</main>
+</body>
+</html>
