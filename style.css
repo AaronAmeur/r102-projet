@@ -268,3 +268,7 @@ a:active {
     justify-content: space-between;
     gap: 16px;
 }
+
+label {
+    color: #F5F1EA;
+}
