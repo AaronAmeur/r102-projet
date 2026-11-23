@@ -36,8 +36,27 @@ header {
     padding: 0 20px;
 }
 
-.logo h2 {
-    font-weight: bold
+.logo,
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    display: block;
+    width: 40px;
+    height: 40px;
+    max-width: 40px;
+    max-height: 40px;
+    flex-shrink: 0;
+}
+
+.logo h2,
+.brand h2 {
+    font-weight: bold;
+    white-space: nowrap;
 }
 
 .blanc {
@@ -46,10 +65,13 @@ header {
 
 nav {
     display: flex;
-    gap: 30px;
+    gap: 16px;
     font-size: 16px;
 }
 
+nav a {
+    white-space: nowrap;
+}
 
 /* IMAGES */
 img {
