@@ -80,6 +80,33 @@ nav a {
     gap: 8px;
 }
 
+.home-header a {
+    color: #F5F1EA;
+}
+
+.home-header {
+    min-height: 125px;
+    box-sizing: border-box;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 8px 28px 0 10px;
+    border-bottom: 1px solid #000;
+}
+
+.home-header .logo {
+    display: flex;
+    align-self: center;
+}
+
+.home-header nav {
+    align-items: flex-start;
+    gap: clamp(18px, 2.5vw, 32px);
+    padding-top: 8px;
+    font-size: 22px;
+}
+
+
+
 /* IMAGES */
 img {
     width: 100%;
