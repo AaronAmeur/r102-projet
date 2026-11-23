@@ -36,8 +36,27 @@ header {
     padding: 0 20px;
 }
 
-.logo h2 {
-    font-weight: bold
+.logo,
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    display: block;
+    width: 40px;
+    height: 40px;
+    max-width: 40px;
+    max-height: 40px;
+    flex-shrink: 0;
+}
+
+.logo h2,
+.brand h2 {
+    font-weight: bold;
+    white-space: nowrap;
 }
 
 .blanc {
@@ -46,10 +65,13 @@ header {
 
 nav {
     display: flex;
-    gap: 30px;
+    gap: 16px;
     font-size: 16px;
 }
 
+nav a {
+    white-space: nowrap;
+}
 
 /* IMAGES */
 img {
@@ -233,7 +255,18 @@ a:active {
 
 .horaires_et_publicite_interne {
     display: grid;
+<<<<<<< HEAD
     grid-template-columns: repeat(2, 1fr);
+=======
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    padding: 30px 50px;
+    align-items: stretch;
+
+}
+
+.horaires {
+>>>>>>> 28713932fc1849e89b9d1430cf19cb0c2e2885f5
     line-height: 0.5rem;
 }
 
