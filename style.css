@@ -352,6 +352,11 @@ a:active {
     text-transform: uppercase;
 }
 
+.menus-action {
+    margin-top: 24px;
+    text-align: center;
+}
+
 .login-card {
     text-align: center;
     padding: 40px;
