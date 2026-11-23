@@ -283,6 +283,10 @@ a:active {
     text-align: left;
 }
 
+.publicite_interne h1 {
+    line-height: 0.01rem;
+}
+
 .menu {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
