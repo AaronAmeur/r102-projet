@@ -162,15 +162,12 @@ a:active {
     min-height: 150px;
     border-radius: 20px;
     flex-direction: column;
-
     display: flex;
     text-align: center;
     justify-content: space-between;
-
     padding: 15px 20px;
     box-sizing: border-box;
     text-align: left;
-    
 }
 
 .avis-zone {
@@ -179,7 +176,6 @@ a:active {
     gap: 30px;
     padding: 30px 50px;
     align-items: stretch;
-
 }
 
 .avis img {
@@ -210,7 +206,6 @@ a:active {
     padding: 60px;
 }
 
-
 /* CONCEPT */
 .concept {
     display: grid;
@@ -236,17 +231,29 @@ a:active {
     height: auto;
 }
 
-.horaire_et_publicite_interne {
+.horaires_et_publicite_interne {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-}
-
-.horaires {
+    grid-template-columns: repeat(2, 1fr);
     line-height: 0.5rem;
 }
 
+/*.horaires {
+    line-height: 0.5rem;
+}*/
+
 .publicite_interne {
     background-color: #4d4c4c;
+    width: 100%;
+    max-width: 400px;
+    min-height: 150px;
+    border-radius: 10px;
+    flex-direction: column;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    text-align: left;
 }
 
 .menu {
