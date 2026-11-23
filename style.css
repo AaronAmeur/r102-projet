@@ -250,3 +250,21 @@ a:active {
     width: 100%;
     align-items: center;
 }
+
+.login-card {
+    text-align: center;
+    padding: 40px;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-card .options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
