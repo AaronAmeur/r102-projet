@@ -236,11 +236,17 @@ a:active {
     height: auto;
 }
 
-.horaire {
+.horaire_et_publicite_interne {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+}
 
+.horaires {
+    line-height: 0.5rem;
+}
 
+.publicite_interne {
+    background-color: #4d4c4c;
 }
 
 .menu {
