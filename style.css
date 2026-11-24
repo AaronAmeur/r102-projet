@@ -356,6 +356,16 @@ a:active {
     margin-bottom: 8px;
 }
 
+.sauce-card img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 0 auto 8px;
+}
+
 .menu h3 {
     margin: 0 0 10px;
 }
@@ -377,11 +387,22 @@ a:active {
     padding: 0 20px;
 }
 
+.menus-grid2 {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+    text-align: center;
+}
+
 .menu-card {
     text-align: left;
 }
 
-.menu-card h3 {
+.sauce-card {
+    text-align: center;
+}
+.menu-card , .sauce-card h3 {
     margin: 0 0 4px;
     font-size: 15px;
 }
