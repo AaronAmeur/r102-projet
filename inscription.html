@@ -3,7 +3,9 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" href="style.css">
+	<link id="style-principal" rel="stylesheet" href="style.css">
+	<link id="style-alt" rel="stylesheet" href="stylealt.css" disabled>
+	<script src="script/csscgange.js" defer></script>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -11,28 +13,37 @@
 	<link rel="icon" type="image/x-icon" href="image/kebabe.ico">
 </head>
 <body>
-	<header>
-		<a class="brand" href="index.html"><img class="logo-icon" src="image/kebabe.ico" alt=""><h2><span class="blanc">KEBAB </span>MARKET</h2></a>
-		<nav aria-label="Navigation principale">
-			<a href="index.html#accueil">Accueil</a>
-			<a href="index.html#contact">Contact</a>
-		</nav>
-	</header>
+	<header class="home-header">
+            <div class="logo">
+                <img class="logo-icon" src="image/kebabe.ico" alt="">
+                <h2><span class="blanc">KEBAB </span>MARKET</h2>
+            </div>
+
+            <nav aria-label="Navigation principale">
+                <a href="index.html#accueil">Accueil</a>
+                <a href="index.html#market">Le Market</a>
+                <a href="index.html#kebab">Le kebab</a>
+                <a href="apropos.html">À propos</a>
+                <a href="connexion.html">Votre compte</a>
+                <a href="contact.html">Contact</a>
+                <button class="bouton style-button" type="button">Style</button>
+            </nav>
+        </header>
 	<main>
-		<section class="login-card" aria-labelledby="signup-title">
+		<section class="login-card">
 			<h1 id="signup-title">Créer un compte</h1>
 			<p class="intro">Inscrivez-vous pour rejoindre Kebab Market.</p>
 			<form action="#" method="post">
 				<label for="name">Nom</label>
-				<input id="name" name="name" type="text" autocomplete="family-name" required>
+				<input id="name" name="name" type="text" autocomplete="Nom de famille" required>
 				<label for="first-name">Prénom</label>
-				<input id="first-name" name="first-name" type="text" autocomplete="given-name" required>
+				<input id="first-name" name="first-name" type="text" autocomplete="Prénom" required>
 				<label for="email">Adresse e-mail</label>
-				<input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required>
+				<input id="email" name="email" type="email" autocomplete="email" placeholder="prenom@exemple.com" required>
 				<label for="password">Mot de passe</label>
-				<input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+				<input id="password" name="password" type="password" autocomplete="mot de passe" minlength="8" required>
 				<label for="password-confirmation">Confirmer le mot de passe</label>
-				<input id="password-confirmation" name="password-confirmation" type="password" autocomplete="new-password" minlength="8" required>
+				<input id="password-confirmation" name="password-confirmation" type="password" autocomplete="mot de passe" minlength="8" required>
 				<button type="submit">Créer mon compte</button>
 			</form>
 			<p class="signup">Vous avez déjà un compte ? <a href="connexion.html">Se connecter</a></p>

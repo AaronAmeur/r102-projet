@@ -4,7 +4,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <head>
-        <link rel="stylesheet" href="style.css">
+        <link id="style-principal" rel="stylesheet" href="style.css">
+        <link id="style-alt" rel="stylesheet" href="stylealt.css" disabled>
+        <script src="script/csscgange.js" defer></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,19 +16,20 @@
     </head>
 
     <body>
-        <header>
+        <header class="home-header">
             <div class="logo">
                 <img class="logo-icon" src="image/kebabe.ico" alt="">
                 <h2><span class="blanc">KEBAB </span>MARKET</h2>
             </div>
 
-            <nav>
+            <nav aria-label="Navigation principale">
                 <a href="index.html#accueil">Accueil</a>
-                <a href="index.html#kebab">Le kebab</a>
                 <a href="index.html#market">Le Market</a>
-                <a href="index.html#apropos">À propos</a>
+                <a href="index.html#kebab">Le kebab</a>
+                <a href="apropos.html">À propos</a>
                 <a href="connexion.html">Votre compte</a>
-                <a href="#contact">Contact</a>
+                <a href="contact.html">Contact</a>
+                <button class="bouton style-button" type="button">Style</button>
             </nav>
         </header>
 
@@ -36,14 +39,14 @@
 
             <div class="comp2">
                 <div class="carte">
-                    <img src="image/market1.png" alt="Un market">
+                    <img src="image/market1.png" alt="Intérieur de la supérette Kebab Market">
                     <h5>LA SUPÉRETTE</h5>
                     <h6>Tout pour le quotidien</h6>
                     <a href="#market" class="bouton">Découvrir</a>
                 </div>
 
                 <div class="carte">
-                    <img src="image/kebab1.png" alt="Un kebab">
+                    <img src="image/kebab1.png" alt="Kebab garni prêt à être dégusté">
                     <h5>LE KEBAB</h5>
                     <h6>Une pause gourmande</h6>
                     <a href="#kebab" class="bouton">Voir la carte</a>
@@ -77,7 +80,7 @@
 
                 <div class="concept-image">
                     <img src="image/brochekebab.png"
-                         alt="Une broche de kebab">
+                         alt="Broche verticale de viande de kebab">
                 </div>
             </div>
         </section>
@@ -87,7 +90,7 @@
             <p class="sous-titre">Tout pour votre quotidien</p>
             <div class="galerie-images">
                 <div>
-                    <img src="image/boissons.png" alt="Une boisson">
+                    <img src="image/boissons.png" alt="Sélection de boissons en rayon">
                     <p>Les boissons</p>
                     <p>
                         Venez profiter de notre grande
@@ -97,7 +100,7 @@
                 </div>
 
                 <div>
-                    <img src="image/rayon_pates.png" alt="Un rayon de pâtes">
+                    <img src="image/rayon_pates.png" alt="Rayon d'épicerie contenant pâtes, riz et conserves">
                     <p>L’épicerie</p>
                     <p>
                         Tout le nécessaire ! Des pâtes ,
@@ -106,7 +109,7 @@
                 </div>
 
                 <div>
-                    <img src="image/rayon_yaourts.png" alt="Un rayon de produits frais">
+                    <img src="image/rayon_yaourts.png" alt="Rayon de produits frais avec yaourts et viandes">
                     <p>Les produits frais</p>
                     <p>
                         Nous avons presque tout , que ce
@@ -115,19 +118,19 @@
                 </div>
 
                 <div>
-                    <img src="image/legumes.png" alt="Des légumes">
+                    <img src="image/legumes.png" alt="Assortiment de fruits et légumes frais">
                     <p>Le rayon fruits et légumes</p>
                     <p>Au cas ou vous voulez manger healthy !</p>
                 </div>
 
                 <div>
-                    <img src="image/Snacks.png" alt="Des snacks">
+                    <img src="image/Snacks.png" alt="Étagère de snacks et produits à grignoter">
                     <p>Les snacks</p>
                     <p>Envie de grignoter ? Vous êtes au bon endroit ! </p>
                 </div>
 
                 <div>
-                    <img src="image/hygiene.png" alt="Un rayon dédié à l'hygiène">
+                    <img src="image/hygiene.png" alt="Produits d'hygiène et de soins personnels">
                     <p>L'hygiène</p>
                     <p>De quoi devenir tout beau tout propre !</p>
                 </div>
@@ -139,20 +142,20 @@
         <section id="kebab">
             <h1 class="titre">LE COIN KEBAB</h1>
             <p class="sous-titre">Notre espace restauration</p>
-            <h2>NOS PRODUITS</h2>
+            <h2 id="produits">NOS PRODUITS</h2>
             <div class="menu">
                 <div>
-                    <img src="image/kebabpetit.png" alt="Un kebab bien gourmand">
+                    <img src="image/kebabpetit.png" alt="Sandwich kebab garni de viande et de légumes">
                     <h3>Nos kebabs</h3>
                     <p>En galettes ou en pain, nos kebabs sont les meilleurs de la région !</p>
                 </div>
                 <div>
-                    <img src="image/tacos.png" alt="Un tacos bien gourmand">
+                    <img src="image/tacos.png" alt="Tacos généreux garni de plusieurs viandes">
                     <h3>Nos tacos</h3>
                     <p>Une grosse faim ? Laissez-vous tenter par nos tacos gourmands et généreux !</p>
                 </div>
                 <div>
-                    <img src="image/burger.png" alt="Un burger bien gourmand">
+                    <img src="image/burger.png" alt="Burger avec steak, fromage et légumes">
                     <h3>Nos burgers</h3>
                     <p>Nos burgers sont parfaits pour un petit casse-dalle avant votre vrai repas !</p>
                 </div>
@@ -160,20 +163,23 @@
             <h2 class="menus-heading">NOS MENUS</h2>
             <div class="menus-grid">
                 <article class="menu-card">
-                    <img src="image/kebabpetit.png" alt="Menu avec un kebab">
+                    <img src="image/menukebab.png" alt="Menu kebab accompagné de frites et d'une boisson">
                     <h3>Menu Classique</h3>
                     <p>Kebab + frites + boisson</p>
                 </article>
                 <article class="menu-card">
-                    <img src="image/tacos.png" alt="Menu avec un tacos">
+                    <img src="image/menutacos.png" alt="Menu tacos accompagné de frites et d'une boisson">
                     <h3>Menu Gourmand</h3>
                     <p>Tacos + frites + boisson</p>
                 </article>
                 <article class="menu-card">
-                    <img src="image/burger.png" alt="Menu avec un burger">
+                    <img src="image/menuburger.png" alt="Menu burger accompagné de frites et d'une boisson">
                     <h3>Menu Burger</h3>
                     <p>Burger + frites + boisson</p>
                 </article>
+            </div>
+            <div class="menus-action">
+                <a class="bouton" href="menu.html">Ouvrir la carte</a>
             </div>
         </section>
 
