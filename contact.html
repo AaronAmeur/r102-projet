@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link id="style-principal" rel="stylesheet" href="style.css">
+        <link id="style-alt" rel="stylesheet" href="stylealt.css" disabled>
+        <script src="script/csscgange.js" defer></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+        <title>Contact</title>
+        <link rel="icon" type="image/x-icon" href="image/kebabe.ico">
+    </head>
+<body>
+<header class="home-header">
+            <div class="logo">
+                <img class="logo-icon" src="image/kebabe.ico" alt="">
+                <h2><span class="blanc">KEBAB </span>MARKET</h2>
+            </div>
+
+            <nav aria-label="Navigation principale">
+                <a href="index.html#accueil">Accueil</a>
+                <a href="index.html#market">Le Market</a>
+                <a href="index.html#kebab">Le kebab</a>
+                <a href="index.html#apropos">À propos</a>
+                <a href="connexion.html">Votre compte</a>
+                <a href="contact.html">Contact</a>
+                <button class="bouton style-button" type="button">Style</button>
+            </nav>
+</header>
+	<main>
+	    <form class="avis-form">
+            <div class="formulaire">
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom" required>
+            </div>
+
+            <div class="formulaire">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+
+            <fieldset>
+                <p>Sexe</p>
+                <label>
+                    <input type="radio" name="sexe" value="homme">
+                        Homme
+                </label>
+                <label>
+                    <input type="radio" name="sexe" value="femme">
+                        Femme
+                </label>
+            </fieldset>
+
+            <div class="formulaire">
+                <label for="commentaire">Votre avis</label>
+                    <textarea id="commentaire" name="commentaire" required></textarea>
+            </div>
+            <button type="submit">Envoyer mon avis</button>
+        </form>
+        <script src="script/mail.js" defer></script>
+	</main>
+</body>
+</html>

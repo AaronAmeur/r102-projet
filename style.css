@@ -418,3 +418,27 @@ a:active {
     justify-content: space-between;
     gap: 16px;
 }
+
+.avis-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.formulaire {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+}
+
+fieldset label {
+    margin-right: 16px;
+}
