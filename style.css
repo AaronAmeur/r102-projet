@@ -442,3 +442,26 @@ fieldset {
 fieldset label {
     margin-right: 16px;
 }
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E3D8C6;
+    color: #F5F1EA;
+    padding: 0 20px;
+}
+
+.home-footer .faq{
+    display: inline-block;
+    color: #F5F1EA;
+    background-color: #000;
+    padding: 0.625em 1.25em;
+    border-radius: 0.3125em;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-footer h2{
+    color:#000
+}
