@@ -7,7 +7,7 @@ document.getElementById("avis-form").addEventListener("submit", function(event) 
     const commentaire = document.getElementById("commentaire").value;
 
     const destinataire = "contact@kebab-market.fr";
-    const sujet = "Kebab Market : nouveau avie";
+    const sujet = "Kebab Market : nouvel avis";
 
     const message =
         "Nouvel avis\n" +
