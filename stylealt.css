@@ -84,6 +84,11 @@ section {
     opacity: 0.85;
 }
 
+.publicite_interne button {
+    background-color: #ffffff;
+    color: #2f5d46;
+}
+
 /* HEADER */
 .home-header {
     display: flex;
@@ -127,6 +132,119 @@ section {
     font-size: 0.875rem;
 }
 
+/* ACCUEIL (haut de la page) */
+.acueil {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    column-gap: 5%;
+}
+
+.acueil .titre {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: end;
+    font-size: 5rem;
+    line-height: 1;
+}
+
+.acueil .sous-titre {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+    margin-top: 1.5rem;
+}
+
+.acueil .concept {
+    grid-column: 1 / 3;
+}
+
+/* panneau vert à droite */
+.comp2 {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    background-color: #a9b99a;
+    border-radius: 30px;
+    padding: 1.5rem 10%;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    column-gap: 1rem;
+}
+
+.comp2 h5 {
+    font-size: 1.25rem;
+    color: #2f5d46;
+}
+
+.comp2 h6 {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.comp2 .bouton {
+    display: none;
+}
+
+/* carte du kebab : display contents = ses éléments se placent directement dans le panneau */
+.comp2 .carte:last-child {
+    display: contents;
+}
+
+.comp2 .carte:last-child img {
+    grid-column: 1 / 3;
+    grid-row: 1;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.comp2 .carte:last-child h5 {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: end;
+}
+
+.comp2 .carte:last-child h6 {
+    grid-column: 1;
+    grid-row: 3;
+    align-self: start;
+}
+
+/* petite carte blanche de la supérette */
+.comp2 .carte:first-child {
+    grid-column: 2;
+    grid-row: 2 / 4;
+    margin-top: 1rem;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 0.8rem;
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    column-gap: 1rem;
+}
+
+.comp2 .carte:first-child img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.comp2 .carte:first-child h5 {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+}
+
+.comp2 .carte:first-child h6 {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: start;
+    margin-top: 1rem;
+}
+
 /* FOOTER */
 .home-footer {
     background-color: #1f2622;
@@ -154,6 +272,7 @@ section {
     border-radius: 8px;
     font-weight: 600;
 }
+
 .video {
 	width: min(100%, 50rem);
 	margin: 0 auto 2rem;
