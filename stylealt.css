@@ -29,12 +29,12 @@ select {
 	font: inherit;
 }
 
-.video-slot {
-	width: min(100%, 800px);
+.video {
+	width: min(100%, 50rem);
 	margin: 0 auto 2rem;
 }
 
-.video-slot iframe {
+.video iframe {
 	display: block;
 	width: 100%;
 	aspect-ratio: 16 / 9;
