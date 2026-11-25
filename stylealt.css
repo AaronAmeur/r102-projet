@@ -28,3 +28,15 @@ textarea,
 select {
 	font: inherit;
 }
+
+.video-slot {
+	width: min(100%, 800px);
+	margin: 0 auto 2rem;
+}
+
+.video-slot iframe {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	border: 0;
+}

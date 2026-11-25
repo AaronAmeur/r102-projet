@@ -281,6 +281,19 @@ a:active {
     max-width: 549px;
 }
 
+/* VIDEO */
+.video-slot {
+    width: min(100%, 800px);
+    margin: 0 auto 32px;
+}
+
+.video-slot iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
 /* HORAIRES ET PUBLICITE */
 .horaires_et_publicite_interne {
     display: grid;
