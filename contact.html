@@ -23,7 +23,7 @@
         <!-- JavaScript -->
         <script src="script/csscgange.js" defer></script>
 
-        <!-- Les Polise -->
+        <!-- Les Polices -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -32,12 +32,14 @@
         <title>Contact</title>
         <link rel="icon" type="image/x-icon" href="image/kebabico.ico">
     </head>
-    <body>
+    <body id="top">
+        <!-- Les affichages de haut de page -->
         <header class="home-header">
             <div class="logo">
                 <img class="logo-icon" src="image/kebabico.ico" alt="Logo de Kebab Market">
                 <h2><span class="blanc">KEBAB </span>MARKET</h2>
             </div>
+            <!-- Les liens internes -->
             <nav aria-label="Navigation principale">
                 <a href="index.html#accueil">Accueil</a>
                 <a href="index.html#market">Le Market</a>
@@ -52,14 +54,17 @@
         <main>
             <h1 class="titre-secondaire">Contact</h1>
             <form id="avis-form" class="avis-form">
+                <!-- ENTREE PRENOM -->
                 <div class="formulaire">
                     <label for="prenom">Prénom</label>
                     <input type="text" id="prenom" name="prenom" required>
                 </div>
+                <!-- ENTREE NOM -->
                 <div class="formulaire">
                     <label for="nom">Nom</label>
                     <input type="text" id="nom" name="nom" required>
                 </div>
+                <!--- BOUTON CHOIX DU SEXE -->
                 <fieldset>
                     <legend>Sexe</legend>
                     <label>
@@ -71,6 +76,7 @@
                             Femme
                     </label>
                 </fieldset>
+                <!-- ENTREE AVIS -->
                 <div class="formulaire">
                     <label for="commentaire">Votre avis</label>
                         <textarea id="commentaire" name="commentaire" required></textarea>
@@ -83,8 +89,9 @@
             <div class="haut-footer">
                 <h2>Kebab Market - l'expertise liee a l'efficacite</h2>
                 <nav>
-                    <a href="apropos.html" class="faq">FAQ</a>
-                    <a href="contact.html" class="mail">Laissez-nous un mail</a>
+                    <a href="apropos.html">FAQ</a>
+                    <a href="contact.html">Laissez-nous un mail</a>
+                    <a href="#top"> Retour en haut</a>
                 </nav>
             </div>
             <div class="adresse">
@@ -101,10 +108,11 @@
                     <span>Kebab Market</span>
                 </div>
                 <nav class="footer-reseaux" aria-label="Réseaux sociaux">
-                    <a href="https://www.facebook.com/p/Lescale-05-61578069316669/?locale=fr_FR">
+                <!-- Des liens vers des pages de reseaux sociaux-->
+                    <a href="https://www.facebook.com/p/Lescale-05-61578069316669/?locale=fr_FR" >
                         <img src="image/facebook.webp" alt="Logo Facebook">
                     </a>
-                    <a href="https://www.linkedin.com/in/mickaelmartinnevot/">
+                    <a href="https://www.linkedin.com/in/mickaelmartinnevot/" >
                         <img src="image/lkdn.webp" alt="Logo LinkedIn">
                     </a>
                     <a href="https://www.youtube.com/@kebab-market">
@@ -116,6 +124,7 @@
                     <a href="https://www.mickael-martin-nevot.com/univ-amu/iut/but-informatique/developpement-d-interfaces-web/?:s18-projet.pdf">
                         <img src="https://imagizer.imageshack.com/v2/280x200q70/922/tz5TNj.png" alt="Logo mickaelmartinnevot">
                     </a>
+                    <a href="http://www.w3-annuaire.com/vote-w3-annuaire.php?id_site_vote=18177" target="_blank"><img src="http://www.w3-annuaire.com/images/logo-w3-annuaire.gif"  alt="W3 Annuaire"></a>
                 </nav>
             </div>
         </footer>
