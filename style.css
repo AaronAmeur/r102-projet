@@ -497,6 +497,16 @@ fieldset label {
     padding: 0 1.25rem;
 }
 
+.apropos {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0.9375rem 1.25rem;
+    text-align: left;
+}
+
 @media (max-width: 52rem) {
     .home-header {
         flex-direction: column;
