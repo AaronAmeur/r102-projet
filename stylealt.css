@@ -5,26 +5,6 @@
     box-sizing: border-box;
 }
 
-body {
-	margin: 0;
-	padding: 1rem;
-	font-family: Arial, sans-serif;
-	line-height: 1.5;
-	color: #222;
-	background: #fff;
-}
-
-h1,
-h2,
-h3,
-p {
-	margin: 0 0 1rem;
-}
-
-a {
-	color: #666;
-}
-
 button,
 input,
 textarea,
@@ -54,6 +34,13 @@ a {
     color: #2f5d46;
 }
 
+body > br,
+section > br,
+.horaires > br,
+.publicite_interne > br {
+    display: none;
+}
+
 /* TITRES */
 h1 {
     font-size: 2.5rem;
@@ -63,20 +50,40 @@ h1 {
 h2 {
     font-size: 1.75rem;
     color: #2f5d46;
+    margin-bottom: 0.5rem;
 }
 
 h3 {
     font-size: 1.25rem;
+    color: #2f5d46;
+    margin-bottom: 0.5rem;
+}
+
+h4 {
+    font-size: 1.1rem;
+    color: #1f2622;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 0.8rem;
 }
 
 .titre {
-    font-size: 3rem;
+    font-size: 2.75rem;
     font-weight: 800;
     color: #2f5d46;
 }
 
+.titre-secondaire {
+    font-size: 2.25rem;
+    font-weight: 800;
+}
+
 .sous-titre {
     font-size: 1.125rem;
+    font-weight: 400;
+    color: #1f2622;
     margin-bottom: 2rem;
 }
 
@@ -104,7 +111,7 @@ section {
     opacity: 0.85;
 }
 
-.publicite_interne button {
+.boutonblanc {
     background-color: #ffffff;
     color: #2f5d46;
 }
@@ -130,6 +137,7 @@ section {
 
 .logo h2 {
     font-size: 1.375rem;
+    margin-bottom: 0;
 }
 
 .home-header nav {
@@ -174,12 +182,9 @@ section {
     margin-top: 1.5rem;
 }
 
-.acueil .concept {
-    grid-column: 1 / 3;
-}
-
 /* panneau vert à droite */
 .comp2 {
+    position: relative;
     grid-column: 2;
     grid-row: 1 / 3;
     background-color: #a9b99a;
@@ -190,18 +195,15 @@ section {
     column-gap: 1rem;
 }
 
-.comp2 h5 {
+.comp2 h3 {
     font-size: 1.25rem;
-    color: #2f5d46;
+    margin: 0;
 }
 
-.comp2 h6 {
+.comp2 h4 {
     font-size: 1rem;
     font-weight: 400;
-}
-
-.comp2 .bouton {
-    display: none;
+    margin: 0;
 }
 
 /* carte du kebab : display contents = ses éléments se placent directement dans le panneau */
@@ -218,13 +220,13 @@ section {
     border-radius: 20px;
 }
 
-.comp2 .carte:last-child h5 {
+.comp2 .carte:last-child h3 {
     grid-column: 1;
     grid-row: 2;
     align-self: end;
 }
 
-.comp2 .carte:last-child h6 {
+.comp2 .carte:last-child h4 {
     grid-column: 1;
     grid-row: 3;
     align-self: start;
@@ -252,99 +254,159 @@ section {
     border-radius: 12px;
 }
 
-.comp2 .carte:first-child h5 {
+.comp2 .carte:first-child h3 {
     grid-column: 2;
     grid-row: 1;
     align-self: end;
 }
 
-.comp2 .carte:first-child h6 {
+.comp2 .carte:first-child h4 {
     grid-column: 2;
     grid-row: 2;
     align-self: start;
     margin-top: 1rem;
 }
 
-/* FOOTER */
-.home-footer {
-    background-color: #1f2622;
-    color: #ffffff;
-    padding: 2rem 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+/* les deux boutons sortent du panneau et vont à gauche, sous le titre */
+.comp2 .bouton {
+    position: absolute;
+    top: calc(50% + 7rem);
+    left: -81.8%;
 }
 
-.home-footer h2 {
-    color: #ffffff;
-    font-size: 1.25rem;
-}
-
-.home-footer nav {
-    display: flex;
-    gap: 1rem;
-}
-
-.home-footer nav a {
+.comp2 .carte:first-child .bouton {
+    left: calc(-81.8% + 10.5rem);
     background-color: #ffffff;
-    color: #1f2622;
-    padding: 0.6rem 1.2rem;
-    border-radius: 8px;
-    font-weight: 600;
+    color: #2f5d46;
 }
 
-.video {
-	width: min(100%, 50rem);
-	margin: 0 auto 2rem;
+/* CONCEPT */
+.acueil .concept {
+    grid-column: 1 / 3;
+    display: grid;
+    grid-template-columns: 28% 1fr 1fr;
+    grid-template-rows: auto auto auto auto auto 1fr;
+    column-gap: 4%;
+    align-items: start;
+    margin-top: 4rem;
 }
 
-.video iframe {
-	display: block;
-	width: 100%;
-	aspect-ratio: 16 / 9;
-	border: 0;
+.concept-texte {
+    display: contents;
 }
 
-.bas-footer {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	padding: 0.5rem 1.25rem;
+.concept-texte h2 {
+    grid-column: 1 / 4;
+    grid-row: 1;
+    margin-bottom: 1.5rem;
 }
 
-.footer-identite,
-.footer-marque,
-.footer-reseaux {
-	display: flex;
-	align-items: center;
+.concept-image {
+    grid-column: 1;
+    grid-row: 2 / 7;
 }
 
-.footer-identite {
-	gap: 0.75rem;
+.concept-image img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 20px;
 }
 
-.footer-identite img,
-.footer-marque img {
-	width: 1.5rem;
-	height: 1.5rem;
+.concept-texte h3:nth-of-type(1) {
+    grid-column: 2;
+    grid-row: 2;
 }
 
-.footer-reseaux {
-	gap: 0.875rem;
+.concept-texte p:nth-of-type(1) {
+    grid-column: 2;
+    grid-row: 3;
 }
 
-.footer-reseaux a {
-	display: inline-flex;
+.concept-texte h3:nth-of-type(2) {
+    grid-column: 3;
+    grid-row: 2;
 }
 
-.footer-reseaux img {
-	width: 1.75rem;
-	height: 1.75rem;
+.concept-texte p:nth-of-type(2) {
+    grid-column: 3;
+    grid-row: 3;
 }
 
-@media (max-width: 34rem) {
-	.bas-footer {
-		flex-wrap: wrap;
-		gap: 0.75rem;
-	}
+.concept-texte h3:nth-of-type(3) {
+    grid-column: 3;
+    grid-row: 4;
+}
+
+.concept-texte p:nth-of-type(3) {
+    grid-column: 3;
+    grid-row: 5;
+}
+
+/* LA SUPÉRETTE */
+.galerie-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.galerie-images img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 0.6rem;
+}
+
+.galerie-images p:first-of-type {
+    font-weight: 700;
+    color: #2f5d46;
+    margin-bottom: 0.2rem;
+}
+
+.galerie-images p:last-of-type {
+    font-size: 0.9rem;
+}
+
+/* LE COIN KEBAB */
+#kebab {
+    width: 100%;
+    padding: 4rem 5%;
+    background-color: #2f5d46;
+}
+
+#kebab h2,
+#kebab h3,
+#kebab h4,
+#kebab p {
+    color: #ffffff;
+}
+
+#produits {
+    font-size: 0.95rem;
+    letter-spacing: 0.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.menu img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 0.6rem;
+}
+
+.menu h4 {
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+
+.menu p {
+    font-size: 0.9rem;
 }
