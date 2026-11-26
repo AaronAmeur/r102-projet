@@ -447,7 +447,8 @@ fieldset label {
 }
 
 /* FOOTER */
-.haut-footer {
+.haut-footer,
+.adresse {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -456,7 +457,11 @@ fieldset label {
     color: #000;
 }
 
-.haut-footer a, .haut-footer h2,
+.haut-footer a,
+.haut-footer h2,
+.adresse h3,
+.adresse p,
+.adresse a,
 .home-footer h2 {
     color: #000;
 }
