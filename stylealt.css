@@ -1,76 +1,417 @@
+/* RESET */
 * {
-	box-sizing: border-box;
-}
-
-body {
-	margin: 0;
-	padding: 1rem;
-	font-family: Arial, sans-serif;
-	line-height: 1.5;
-	color: #222;
-	background: #fff;
-}
-
-h1,
-h2,
-h3,
-p {
-	margin: 0 0 1rem;
-}
-
-.sous-titre {
-	text-align: center;
-}
-
-a {
-	color: #666;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 button,
 input,
 textarea,
 select {
-	font: inherit;
+    font: inherit;
 }
 
-.video {
-	width: min(100%, 50rem);
-	margin: 0 auto 2rem;
+/* PAGE */
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #f4efe4;
+    color: #1f2622;
+    line-height: 1.5;
 }
 
-.video iframe {
-	display: block;
-	width: 100%;
-	aspect-ratio: 16 / 9;
-	border: 0;
+img {
+    max-width: 100%;
+    display: block;
 }
 
-.bas-footer {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	padding: 0.5rem 1.25rem;
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
-.footer-identite,
-.footer-marque,
-.footer-reseaux {
-	display: flex;
-	align-items: center;
+.blanc {
+    color: #2f5d46;
 }
 
-.footer-identite {
-	gap: 0.75rem;
+body > br,
+section > br,
+.horaires > br,
+.publicite_interne > br {
+    display: none;
 }
 
-.footer-identite img,
-.footer-marque img {
-	width: 1.5rem;
-	height: 1.5rem;
+/* TITRES */
+h1 {
+    font-size: 2.5rem;
+    color: #2f5d46;
 }
 
-.footer-reseaux {
-	gap: 0.875rem;
+h2 {
+    font-size: 1.75rem;
+    color: #2f5d46;
+    margin-bottom: 0.5rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+    color: #2f5d46;
+    margin-bottom: 0.5rem;
+}
+
+h4 {
+    font-size: 1.1rem;
+    color: #1f2622;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 0.8rem;
+}
+
+.titre {
+    font-size: 2.75rem;
+    font-weight: 800;
+    color: #2f5d46;
+}
+
+.titre-secondaire {
+    font-size: 2.25rem;
+    font-weight: 800;
+}
+
+.sous-titre {
+    font-size: 1.125rem;
+    font-weight: 400;
+    color: #1f2622;
+    margin-bottom: 2rem;
+}
+
+/* SECTIONS */
+section {
+    width: 90%;
+    margin: 0 auto;
+    padding: 4rem 0;
+}
+
+/* BOUTONS */
+.bouton {
+    display: inline-block;
+    background-color: #2f5d46;
+    color: #ffffff;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.bouton:hover {
+    opacity: 0.85;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 2px #fff;
+}
+
+.boutonblanc {
+    background-color: #ffffff;
+    color: #2f5d46;
+}
+
+/* HEADER */
+.home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 5%;
+    padding: 1rem 0;
+    border-bottom: 1px solid #c9d3bd;
+    background-color: #f4efe4;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.logo-icon {
+    width: 2.2rem;
+}
+
+.logo h2 {
+    font-size: 1.375rem;
+    margin-bottom: 0;
+    color: #f4b97a;
+    text-shadow: 0 0 2px #e49000;
+}
+
+.home-header nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.home-header nav a {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.home-header nav a:hover {
+    color: #2f5d46;
+}
+
+.style-button {
+    padding: 0.5rem 1.1rem;
+    font-size: 0.875rem;
+}
+
+/* ACCUEIL (haut de la page) */
+.acueil {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    column-gap: 5%;
+}
+
+.acueil .titre {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: end;
+    font-size: 5rem;
+    line-height: 1;
+}
+
+.acueil .sous-titre {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+    margin-top: 1.5rem;
+}
+
+/* panneau vert à droite */
+.comp2 {
+    position: relative;
+    grid-column: 2;
+    grid-row: 1 / 3;
+    background-color: #a9b99a;
+    border-radius: 30px;
+    padding: 1.5rem 10%;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    column-gap: 1rem;
+}
+
+.comp2 h3 {
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+.comp2 h4 {
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* carte du kebab : display contents = ses éléments se placent directement dans le panneau */
+.comp2 .carte:last-child {
+    display: contents;
+}
+
+.comp2 .carte:last-child img {
+    grid-column: 1 / 3;
+    grid-row: 1;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.comp2 .carte:last-child h3 {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: end;
+}
+
+.comp2 .carte:last-child h4 {
+    grid-column: 1;
+    grid-row: 3;
+    align-self: start;
+}
+
+/* petite carte blanche de la supérette */
+.comp2 .carte:first-child {
+    grid-column: 2;
+    grid-row: 2 / 4;
+    margin-top: 1rem;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 0.8rem;
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    column-gap: 1rem;
+}
+
+.comp2 .carte:first-child img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.comp2 .carte:first-child h3 {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+}
+
+.comp2 .carte:first-child h4 {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: start;
+    margin-top: 1rem;
+}
+
+/* les deux boutons sortent du panneau et vont à gauche, sous le titre */
+.comp2 .bouton {
+    position: absolute;
+    top: calc(50% + 7rem);
+    left: -81.8%;
+}
+
+.comp2 .carte:first-child .bouton {
+    left: calc(-81.8% + 10.5rem);
+    background-color: #ffffff;
+    color: #2f5d46;
+}
+
+/* CONCEPT */
+.acueil .concept {
+    grid-column: 1 / 3;
+    display: grid;
+    grid-template-columns: 28% 1fr 1fr;
+    grid-template-rows: auto auto auto auto auto 1fr;
+    column-gap: 4%;
+    align-items: start;
+    margin-top: 4rem;
+    padding-top: 3rem;
+    border-top: 1px solid #c9d3bd;
+}
+
+.concept-texte {
+    display: contents;
+}
+
+.concept-texte h2 {
+    grid-column: 1 / 4;
+    grid-row: 1;
+    margin-bottom: 1.5rem;
+}
+
+.concept-image {
+    grid-column: 1;
+    grid-row: 2 / 7;
+}
+
+.concept-image img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.concept-texte h3:nth-of-type(1) {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.concept-texte p:nth-of-type(1) {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+.concept-texte h3:nth-of-type(2) {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.concept-texte p:nth-of-type(2) {
+    grid-column: 3;
+    grid-row: 3;
+}
+
+.concept-texte h3:nth-of-type(3) {
+    grid-column: 3;
+    grid-row: 4;
+}
+
+.concept-texte p:nth-of-type(3) {
+    grid-column: 3;
+    grid-row: 5;
+}
+
+/* LA SUPÉRETTE */
+#market {
+    border-top: 1px solid #c9d3bd;
+}
+
+.galerie-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.galerie-images img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 0.6rem;
+}
+
+.galerie-images p:first-of-type {
+    font-weight: 700;
+    color: #2f5d46;
+    margin-bottom: 0.2rem;
+}
+
+.galerie-images p:last-of-type {
+    font-size: 0.9rem;
+}
+
+/* LE COIN KEBAB */
+#kebab {
+    width: 100%;
+    padding: 4rem 5%;
+    background-color: #2f5d46;
+}
+
+#kebab h2,
+#kebab h3,
+#kebab h4,
+#kebab p {
+    color: #ffffff;
+}
+
+#produits {
+    font-size: 0.95rem;
+    letter-spacing: 0.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
 }
 
 .footer-reseaux a {
