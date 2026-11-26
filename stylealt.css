@@ -49,6 +49,7 @@ select {
 }
 
 .footer-identite,
+.footer-marque,
 .footer-reseaux {
 	display: flex;
 	align-items: center;
