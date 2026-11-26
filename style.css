@@ -524,6 +524,7 @@ fieldset label {
 .footer-reseaux img {
     width: 1.75rem;
     height: 1.75rem;
+    border: 0;
 }
 
 .apropos {
