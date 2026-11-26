@@ -111,6 +111,16 @@ section {
     opacity: 0.85;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 2px #fff;
+}
+
 .boutonblanc {
     background-color: #ffffff;
     color: #2f5d46;

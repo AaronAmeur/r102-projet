@@ -16,7 +16,7 @@ h1, h2, h3, h4, h5, h6,
     color: #F7971D;
 }
 
-p, label, .blanc {
+p, label, legend, .blanc {
     color: #F5F1EA;
 }
 
@@ -147,6 +147,8 @@ a:active {
     color: #F7A71D;
     text-decoration: none;
 }
+
+
 
 /* IMAGES */
 
@@ -637,4 +639,15 @@ fieldset label {
     .menus-grille2 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+}
+
+/*accesibilité*/
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #cc0055;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 2px #fff;
 }
