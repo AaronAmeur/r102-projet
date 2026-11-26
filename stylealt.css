@@ -18,6 +18,10 @@ p {
 	margin: 0 0 1rem;
 }
 
+.sous-titre {
+	text-align: center;
+}
+
 a {
 	color: #666;
 }
