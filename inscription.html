@@ -3,6 +3,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Créez votre compte Kebab Market.">
 	<link id="style-principal" rel="stylesheet" href="style.css">
 	<link id="style-alt" rel="stylesheet" href="stylealt.css" disabled>
 	<script src="script/csscgange.js" defer></script>
@@ -10,12 +11,12 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 	<title>Inscription - Kebab Market</title>
-	<link rel="icon" type="image/x-icon" href="image/kebabe.ico">
+	<link rel="icon" type="image/x-icon" href="image/kebabico.ico">
 </head>
 <body>
 	<header class="home-header">
             <div class="logo">
-                <img class="logo-icon" src="image/kebabe.ico" alt="">
+                <img class="logo-icon" src="image/kebabico.ico" alt="Logo de Kebab Market">
                 <h2><span class="blanc">KEBAB </span>MARKET</h2>
             </div>
 
@@ -35,19 +36,56 @@
 			<p class="intro">Inscrivez-vous pour rejoindre Kebab Market.</p>
 			<form action="#" method="post">
 				<label for="name">Nom</label>
-				<input id="name" name="name" type="text" autocomplete="Nom de famille" required>
+				<input id="name" name="name" type="text" autocomplete="family-name" required>
 				<label for="first-name">Prénom</label>
-				<input id="first-name" name="first-name" type="text" autocomplete="Prénom" required>
+				<input id="first-name" name="first-name" type="text" autocomplete="given-name" required>
 				<label for="email">Adresse e-mail</label>
 				<input id="email" name="email" type="email" autocomplete="email" placeholder="prenom@exemple.com" required>
 				<label for="password">Mot de passe</label>
-				<input id="password" name="password" type="password" autocomplete="mot de passe" minlength="8" required>
+				<input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
 				<label for="password-confirmation">Confirmer le mot de passe</label>
-				<input id="password-confirmation" name="password-confirmation" type="password" autocomplete="mot de passe" minlength="8" required>
+				<input id="password-confirmation" name="password-confirmation" type="password" autocomplete="new-password" minlength="8" required>
 				<button type="submit">Créer mon compte</button>
 			</form>
 			<p class="signup">Vous avez déjà un compte ? <a href="connexion.html">Se connecter</a></p>
 		</section>
 	</main>
+        <footer>
+            <div class="haut-footer">
+                <h2>Kebab Market - l'expertise liee a l'efficacite</h2>
+                <nav>
+                    <a href="apropos.html" class="faq">FAQ</a>
+                    <a href="contact.html" class="mail">Laissez-nous un mail</a>
+                </nav>
+            </div>
+            <div class="adresse">
+                <h3>Notre adresse :</h3>
+                <p>
+                    <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x12c98d8e9e0b3e41:0x7640a64b13faa8f5?sa=X&amp;ved=1t:8290&amp;ictx=111">
+                        413 Av. Gaston Berger, 13100 Aix-en-Provence
+                    </a>
+                </p>
+            </div>
+            <div class="bas-footer">
+                <div class="footer-identite">
+                    <img src="image/kebabico.ico" alt="Logo Kebab Market">
+                    <span>Kebab Market</span>
+                </div>
+                <nav class="footer-reseaux" aria-label="Réseaux sociaux">
+                    <a href="https://www.facebook.com/p/Lescale-05-61578069316669/?locale=fr_FR">
+                        <img src="image/facebook.webp" alt="Logo Facebook">
+                    </a>
+                    <a href="https://www.linkedin.com/in/mickaelmartinnevot/">
+                        <img src="image/lkdn.webp" alt="Logo LinkedIn">
+                    </a>
+                    <a href="https://www.youtube.com/@kebab-market">
+                        <img src="image/ytb.webp" alt="Logo YouTube">
+                    </a>
+                    <a href="https://www.instagram.com/fan_de_kebab/">
+                        <img src="image/insta.webp" alt="Logo Instagram">
+                    </a>
+                </nav>
+            </div>
+        </footer>
 </body>
 </html>
