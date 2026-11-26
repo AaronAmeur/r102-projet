@@ -455,7 +455,7 @@ fieldset label {
     margin-right: 1rem;
 }
 
-footer {
+.haut-footer  {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -468,14 +468,33 @@ footer {
     display: inline-block;
     color: #F5F1EA;
     background-color: #000;
-    padding: 0.625em 1.25em;
-    border-radius: 0.3125em;
+    padding: 0.625rem 1.25rem;
+    border-radius: 0.3125rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-footer .mail{
+    display: inline-block;
+    color: #000;
+    background-color: #E6E6E6;
+    padding: 0.625rem 1.25rem;
+    border-radius: 0.3125rem;
     text-decoration: none;
     font-weight: bold;
 }
 
 .home-footer h2{
     color:#000
+}
+
+.bas-footer  {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #454545;
+    color: #F5F1EA;
+    padding: 0 1.25rem;
 }
 
 @media (max-width: 52rem) {
