@@ -487,6 +487,49 @@ select:focus-visible {
     color: #2f5d46;
 }
 
+/* AVIS CLIENTS */
+.avis-zone {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+    gap: 1.875rem;
+    padding: 1.875rem 3.125rem;
+    align-items: stretch;
+    background-color: #a9b99a;
+}
+
+.avis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 37.5rem;
+    min-height: 9.375rem;
+    padding: 0.9375rem 1.25rem;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #ffffff;
+    text-align: left;
+}
+
+.auteur {
+    display: flex;
+    align-items: center;
+    gap: 0.9375rem;
+}
+
+.avis img {
+    width: 2.8125rem;
+    height: 2.8125rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avis p {
+    color: #1f2622;
+    line-height: 1.4;
+    font-size: 0.9rem;
+}
+
 /* HORAIRES ET PUBLICITÉ */
 .horaires_et_publicite_interne {
     display: grid;
@@ -512,4 +555,7 @@ select:focus-visible {
 		flex-wrap: wrap;
 		gap: 0.75rem;
 	}
+    .avis-zone {
+        padding: 1.5rem;
+    }
 }
