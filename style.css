@@ -54,8 +54,8 @@ header {
 }
 
 .logo-icon {
-    width: 2.5rem;
-    height: 2.5rem;
+    width: 1.5rem;
+    height: 1.5rem;
 }
 
 .logo h2, .brand h2 {
@@ -459,15 +459,18 @@ fieldset label {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #E3D8C6;
-    color: #F5F1EA;
+    background-color: #e9cd9f;
+    color: #000000;
     padding: 0 1.25rem;
+}
+.haut-footer a , h2 {
+    color: #000000;
 }
 
 .home-footer .faq{
     display: inline-block;
     color: #F5F1EA;
-    background-color: #000;
+    background-color: #000000;
     padding: 0.625rem 1.25rem;
     border-radius: 0.3125rem;
     text-decoration: none;
@@ -494,7 +497,36 @@ fieldset label {
     align-items: center;
     background-color: #454545;
     color: #F5F1EA;
-    padding: 0 1.25rem;
+    padding: 0.5rem 1.25rem;
+}
+
+.footer-marque,
+.footer-reseaux {
+    display: flex;
+    align-items: center;
+}
+
+.footer-marque {
+    gap: 0.75rem;
+}
+
+.footer-identite img,
+.footer-marque img {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.footer-reseaux {
+    gap: 0.875rem;
+}
+
+.footer-reseaux a {
+    display: inline-flex;
+}
+
+.footer-reseaux img {
+    width: 1.75rem;
+    height: 1.75rem;
 }
 
 .apropos {
@@ -555,6 +587,11 @@ fieldset label {
 }
 
 @media (max-width: 34rem) {
+    .bas-footer {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
     .galerie-images,
     .menu,
     .menus-grille {

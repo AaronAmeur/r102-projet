@@ -40,3 +40,46 @@ select {
 	aspect-ratio: 16 / 9;
 	border: 0;
 }
+
+.bas-footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0.5rem 1.25rem;
+}
+
+.footer-identite,
+.footer-reseaux {
+	display: flex;
+	align-items: center;
+}
+
+.footer-identite {
+	gap: 0.75rem;
+}
+
+.footer-identite img,
+.footer-marque img {
+	width: 1.5rem;
+	height: 1.5rem;
+}
+
+.footer-reseaux {
+	gap: 0.875rem;
+}
+
+.footer-reseaux a {
+	display: inline-flex;
+}
+
+.footer-reseaux img {
+	width: 1.75rem;
+	height: 1.75rem;
+}
+
+@media (max-width: 34rem) {
+	.bas-footer {
+		flex-wrap: wrap;
+		gap: 0.75rem;
+	}
+}
