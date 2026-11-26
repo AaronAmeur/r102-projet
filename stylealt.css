@@ -150,8 +150,8 @@ select:focus-visible {
 .logo h2 {
     font-size: 1.375rem;
     margin-bottom: 0;
-    color: #50320a;
-
+    color: #f4b97a;
+    text-shadow: 0 0 2px #e49000;
 }
 
 .home-header nav {
@@ -431,19 +431,86 @@ select:focus-visible {
     font-size: 0.9rem;
 }
 
-/* NOS MENUS (liste) */
+/* PAGE MENU (comme le style sombre) */
 .menus-heading {
+    margin: 2rem 1.25rem 0.75rem;
+    font-size: 1.25rem;
+}
+
+.menus-grille {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    padding: 0 1.25rem;
+}
+
+.menus-grille2 {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 1.25rem;
+    padding: 0 1.25rem;
+    text-align: center;
+}
+
+.menu-carte {
+    text-align: left;
+}
+
+.sauce-carte {
+    text-align: center;
+}
+
+.menu-carte img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.2 / 1;
+    max-width: none;
+    margin-bottom: 0.5rem;
+    border-radius: 0.5rem;
+    object-fit: cover;
+}
+
+.sauce-carte img {
+    display: block;
+    width: 7.5rem;
+    height: 7.5rem;
+    margin: 0 auto 0.5rem;
+    object-fit: cover;
+}
+
+.menu-carte h3,
+.sauce-carte h3 {
+    margin: 0 0 0.25rem;
+    font-size: 0.9375rem;
+}
+
+.menu-carte p {
+    margin: 0;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.menus-action {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+/* NOS MENUS (liste de l'accueil, dans le coin kebab) */
+#kebab .menus-heading {
     font-size: 2.25rem;
     font-weight: 800;
     margin: 4rem 0 1.5rem;
 }
 
-.menus-grille {
-    display: grid;
+#kebab .menus-grille {
     grid-template-columns: 100%;
+    gap: 0;
+    padding: 0;
 }
 
-.menu-carte {
+#kebab .menu-carte {
     display: grid;
     grid-template-columns: 6rem 1fr;
     column-gap: 1.5rem;
@@ -452,23 +519,24 @@ select:focus-visible {
     border-top: 1px solid #a9b99a;
 }
 
-.menu-carte img {
+#kebab .menu-carte img {
     grid-column: 1;
     grid-row: 1 / 3;
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
     border-radius: 10px;
+    margin-bottom: 0;
 }
 
-.menu-carte h4 {
+#kebab .menu-carte h4 {
     grid-column: 2;
     align-self: end;
     margin: 0;
     font-weight: 700;
 }
 
-.menu-carte p {
+#kebab .menu-carte p {
     grid-column: 2;
     align-self: start;
     margin: 0;
@@ -477,8 +545,7 @@ select:focus-visible {
     letter-spacing: 0.05rem;
 }
 
-.menus-action {
-    margin-top: 1.5rem;
+#kebab .menus-action {
     text-align: right;
 }
 
@@ -825,6 +892,14 @@ fieldset label {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .menus-grille {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .menus-grille2 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
     .horaires_et_publicite_interne {
         grid-template-columns: 100%;
         row-gap: 2rem;
@@ -864,6 +939,14 @@ fieldset label {
     .galerie-images img,
     .menu img {
         aspect-ratio: 16 / 9;
+    }
+
+    .menus-grille {
+        grid-template-columns: 100%;
+    }
+
+    .menus-grille2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .haut-footer,
