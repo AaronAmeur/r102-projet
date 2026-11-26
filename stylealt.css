@@ -414,6 +414,90 @@ select:focus-visible {
     gap: 1.5rem;
 }
 
+.menu img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 0.6rem;
+}
+
+.menu h4 {
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+
+.menu p {
+    font-size: 0.9rem;
+}
+
+/* NOS MENUS (liste) */
+.menus-heading {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin: 4rem 0 1.5rem;
+}
+
+.menus-grille {
+    display: grid;
+    grid-template-columns: 100%;
+}
+
+.menu-carte {
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+    column-gap: 1.5rem;
+    align-items: center;
+    padding: 1rem 0;
+    border-top: 1px solid #a9b99a;
+}
+
+.menu-carte img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-carte h4 {
+    grid-column: 2;
+    align-self: end;
+    margin: 0;
+    font-weight: 700;
+}
+
+.menu-carte p {
+    grid-column: 2;
+    align-self: start;
+    margin: 0;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+}
+
+.menus-action {
+    margin-top: 1.5rem;
+    text-align: right;
+}
+
+#kebab .bouton {
+    background-color: #ffffff;
+    color: #2f5d46;
+}
+
+/* HORAIRES ET PUBLICITÉ */
+.horaires_et_publicite_interne {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 5%;
+    align-items: start;
+    width: 90%;
+    margin: 0 auto;
+    padding: 4rem 0;
+}
+
 .footer-reseaux a {
 	display: inline-flex;
 }
