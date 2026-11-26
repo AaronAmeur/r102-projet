@@ -615,6 +615,7 @@ select:focus-visible {
 .horaires p {
     margin: 0;
     padding: 0.6rem 0;
+    border-bottom: 1px solid #c9d3bd;
 }
 
 .publicite_interne {
